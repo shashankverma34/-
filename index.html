@@ -11,14 +11,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
 
-<!-- Structured Data for Search Engines & Automated Recruiter Parsers -->
+<!-- Structured Data -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Shashank Kumar Verma",
   "jobTitle": "Pharmacist & MBA Candidate (Marketing & Operations)",
-  "telephone": "+91-90602-42714",
   "email": "mailto:Shashankkumarvermal@gmail.com",
   "sameAs": [
     "https://www.linkedin.com/in/Shashank"
@@ -133,11 +132,6 @@ body {
 
 .pill-nav a:hover {
     color: var(--primary);
-}
-
-/* ATS Print Header (Hidden on screen) */
-.ats-header {
-    display: none;
 }
 
 /* Main Wrapper */
@@ -269,6 +263,9 @@ a.contact-chip:hover {
     text-decoration: none;
     cursor: pointer;
     border: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
 }
 
@@ -532,166 +529,10 @@ footer {
         grid-column: span 12;
     }
 }
-
-/* =========================================================
-   ATS-OPTIMIZED PRINT / PDF RESUME STYLESHEET
-   ========================================================= */
-@media print {
-    @page {
-        margin: 0.55in;
-        size: A4;
-    }
-
-    body {
-        background: #ffffff !important;
-        color: #000000 !important;
-        font-family: Arial, Helvetica, sans-serif !important;
-        font-size: 10pt !important;
-        line-height: 1.4 !important;
-    }
-
-    .nav-wrapper,
-    .passport-frame,
-    .status-chip,
-    .action-row,
-    .tile-accent,
-    footer {
-        display: none !important;
-    }
-
-    .ats-header {
-        display: block !important;
-        border-bottom: 1.5pt solid #000000;
-        padding-bottom: 8pt;
-        margin-bottom: 12pt;
-    }
-
-    .ats-header h1 {
-        font-size: 17pt;
-        color: #000000;
-    }
-
-    .ats-header .ats-role {
-        font-size: 10.5pt;
-        font-weight: 700;
-        margin-top: 2pt;
-    }
-
-    .ats-header .ats-meta {
-        font-size: 9.5pt;
-        margin-top: 3pt;
-    }
-
-    .wrapper {
-        max-width: 100% !important;
-        margin: 0 !important;
-        padding: 0 !important;
-    }
-
-    .hero-bento {
-        display: block !important;
-        background: transparent !important;
-        border: none !important;
-        box-shadow: none !important;
-        padding: 0 !important;
-        margin-bottom: 10pt !important;
-    }
-
-    .hero-text h1,
-    .hero-subtitle,
-    .contact-bar {
-        display: none !important;
-    }
-
-    .hero-text p {
-        color: #000000 !important;
-        font-size: 10pt !important;
-        max-width: 100% !important;
-    }
-
-    .bento-grid {
-        display: block !important;
-    }
-
-    .tile,
-    .mini-box {
-        background: transparent !important;
-        border: none !important;
-        box-shadow: none !important;
-        padding: 0 !important;
-        margin-bottom: 10pt !important;
-        page-break-inside: avoid;
-    }
-
-    .tile-kicker {
-        display: none !important;
-    }
-
-    .tile h2 {
-        font-family: Arial, sans-serif !important;
-        font-size: 11.5pt !important;
-        text-transform: uppercase;
-        border-bottom: 1pt solid #000000;
-        padding-bottom: 2pt;
-        margin-bottom: 6pt !important;
-        color: #000000 !important;
-    }
-
-    .role-block + .role-block {
-        margin-top: 8pt !important;
-        padding-top: 0 !important;
-        border-top: none !important;
-    }
-
-    .period-badge,
-    .edu-score {
-        background: transparent !important;
-        border: none !important;
-        color: #000000 !important;
-        padding: 0 !important;
-    }
-
-    .place,
-    .mini-box .tag-line,
-    .mini-box p,
-    .clean-list {
-        color: #000000 !important;
-    }
-
-    .chip-cloud {
-        display: block !important;
-    }
-
-    .chip {
-        display: inline !important;
-        background: transparent !important;
-        border: none !important;
-        color: #000000 !important;
-        padding: 0 !important;
-        font-weight: 400 !important;
-    }
-
-    .chip::after {
-        content: " • ";
-    }
-
-    .chip:last-child::after {
-        content: "";
-    }
-}
 </style>
 </head>
 
 <body>
-
-<!-- Single-Column ATS Header (Appears automatically when saving as PDF) -->
-<div class="ats-header">
-    <h1>SHASHANK KUMAR VERMA</h1>
-    <div class="ats-role">Pharmacist | MBA Candidate (Marketing &amp; Operations) | B. Pharma</div>
-    <div class="ats-meta">
-        Gaya, Bihar | +91 90602 42714 | Shashankkumarvermal@gmail.com | www.linkedin.com/in/Shashank
-    </div>
-</div>
 
 <!-- Floating Glass Navigation -->
 <div class="nav-wrapper">
@@ -711,7 +552,7 @@ footer {
     <!-- Bento Hero Card -->
     <section class="hero-bento">
         <div class="passport-frame">
-            <img src="Gemini_Generated_Image_1mjpbe1mjpbe1mjp.png" alt="Passport photograph of Shashank Kumar Verma"
+            <img src="shashank-profile.jpg" alt="Passport photograph of Shashank Kumar Verma"
                  onerror="this.style.display='none'; this.parentElement.textContent='SV';">
         </div>
 
@@ -734,14 +575,13 @@ footer {
 
             <div class="contact-bar">
                 <span class="contact-chip">Gaya, Bihar</span>
-                <a class="contact-chip" href="tel:+919060242714">+91 90602 42714</a>
                 <a class="contact-chip" href="mailto:Shashankkumarvermal@gmail.com">Shashankkumarvermal@gmail.com</a>
                 <a class="contact-chip" href="https://www.linkedin.com/in/Shashank" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
             </div>
 
             <div class="action-row">
-                <button type="button" class="btn btn-blue" onclick="window.print()">Download ATS Resume (PDF)</button>
-                <a class="btn btn-outline" href="#experience">View Experience</a>
+                <a class="btn btn-blue" href="#experience">View Experience</a>
+                <a class="btn btn-outline" href="#projects">View Projects</a>
             </div>
         </div>
     </section>
