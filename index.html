@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Professional portfolio of Shashank Kumar Verma, B. Pharma graduate and Pharmacist specialising in clinical pharmacy, retail operations, and healthcare marketing.">
+<title>Shashank Kumar Verma | Pharmacist Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --emerald: #0f4c3a;
+    --emerald-mid: #166b52;
+    --emerald-soft: #e7f3ef;
+    --sage-border: #cce2da;
+    --ivory: #f8faf9;
+    --white: #ffffff;
+    --ink: #1b2622;
+    --muted: #52635d;
+    --line: #dde6e2;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+    background: var(--ivory);
+    color: var(--ink);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Layout Shell: Fixed Left Sidebar + Editorial Right Column */
+.layout {
+    display: grid;
+    grid-template-columns: 310px 1fr;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    background: var(--emerald);
+    color: #ffffff;
+    padding: 42px 30px;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow-y: auto;
+}
+
+.avatar-monogram {
+    width: 74px;
+    height: 74px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: #d6f5ea;
+    margin-bottom: 20px;
+}
+
+.sidebar h1 {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 26px;
+    line-height: 1.2;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.role-label {
+    display: inline-block;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    color: #9be0c8;
+    margin-bottom: 26px;
+}
+
+.side-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 28px;
+}
+
+.side-nav a {
+    color: #d5e8e1;
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: background 0.18s ease, color 0.18s ease;
+}
+
+.side-nav a:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+}
+
+.sidebar-contact {
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    padding-top: 20px;
+    font-size: 12.5px;
+    color: #cce3db;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.sidebar-contact a {
+    color: #ffffff;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.sidebar-contact a:hover {
+    text-decoration: underline;
+}
+
+.print-btn {
+    margin-top: 20px;
+    width: 100%;
+    padding: 11px 16px;
+    border-radius: 8px;
+    border: none;
+    background: #d6f5ea;
+    color: var(--emerald);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.print-btn:hover {
+    background: #ffffff;
+    transform: translateY(-1px);
+}
+
+/* Main Editorial Area */
+.content {
+    padding: 56px 7% 72px;
+    max-width: 980px;
+}
+
+/* Intro Banner */
+.intro-banner {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-left: 5px solid var(--emerald);
+    border-radius: 12px;
+    padding: 32px 34px;
+    margin-bottom: 44px;
+    box-shadow: 0 4px 18px rgba(15, 76, 58, 0.04);
+}
+
+.eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    color: var(--emerald-mid);
+    margin-bottom: 8px;
+    display: block;
+}
+
+.intro-banner h2 {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 28px;
+    color: var(--ink);
+    margin-bottom: 12px;
+    line-height: 1.25;
+}
+
+.intro-banner p {
+    color: var(--muted);
+    font-size: 14.5px;
+}
+
+.quick-metrics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-top: 22px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+}
+
+.metric strong {
+    display: block;
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 22px;
+    color: var(--emerald);
+}
+
+.metric span {
+    font-size: 12px;
+    color: var(--muted);
+    font-weight: 500;
+}
+
+/* Sections */
+section {
+    margin-bottom: 48px;
+    scroll-margin-top: 28px;
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 22px;
+}
+
+.section-title h2 {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 23px;
+    color: var(--emerald);
+    white-space: nowrap;
+}
+
+.section-title::after {
+    content: "";
+    height: 1px;
+    background: var(--line);
+    flex: 1;
+}
+
+/* Vertical Timeline for Experience & Internship */
+.timeline {
+    border-left: 2px solid var(--sage-border);
+    padding-left: 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.timeline-item {
+    position: relative;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 22px 24px;
+}
+
+.timeline-item::before {
+    content: "";
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--emerald);
+    border: 3px solid var(--ivory);
+    position: absolute;
+    left: -33px;
+    top: 24px;
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+
+.item-header h3 {
+    font-size: 16.5px;
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.date-pill {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--emerald);
+    background: var(--emerald-soft);
+    padding: 3px 10px;
+    border-radius: 999px;
+}
+
+.org-name {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--emerald-mid);
+    margin-bottom: 10px;
+}
+
+.bullet-list {
+    padding-left: 18px;
+    color: var(--muted);
+    font-size: 13.5px;
+}
+
+.bullet-list li {
+    margin-bottom: 6px;
+}
+
+/* Two-Column Grid Cards */
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.card {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 22px;
+}
+
+.card h3 {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 6px;
+}
+
+.card .sub {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--emerald-mid);
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 13.5px;
+    color: var(--muted);
+}
+
+/* Skills Tags */
+.tag-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.tag {
+    background: var(--emerald-soft);
+    color: var(--emerald);
+    border: 1px solid var(--sage-border);
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12.5px;
+    font-weight: 600;
+}
+
+.tag.neutral {
+    background: #f1f5f4;
+    color: var(--ink);
+    border-color: var(--line);
+}
+
+/* Education Table-like List */
+.edu-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.edu-row {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 18px 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.edu-row h3 {
+    font-size: 15.5px;
+    color: var(--ink);
+}
+
+.edu-row p {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.cgpa-badge {
+    background: var(--emerald);
+    color: #ffffff;
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+
+/* Achievements & Co-Curricular Accent */
+.award-card {
+    border-top: 3px solid var(--emerald);
+}
+
+footer {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    font-size: 12.5px;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* ATS Print Header (Hidden on screen) */
+.ats-header {
+    display: none;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        position: static;
+        height: auto;
+        padding: 32px 6%;
+    }
+
+    .side-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .content {
+        padding: 36px 6% 56px;
+    }
+
+    .grid-2,
+    .quick-metrics {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ATS-Friendly Print Stylesheet */
+@media print {
+    @page {
+        margin: 0.55in;
+        size: A4;
+    }
+
+    body {
+        background: #ffffff !important;
+        color: #000000 !important;
+        font-family: Arial, Helvetica, sans-serif !important;
+        font-size: 10pt !important;
+        line-height: 1.4 !important;
+    }
+
+    .sidebar,
+    .quick-metrics,
+    footer {
+        display: none !important;
+    }
+
+    .layout {
+        display: block !important;
+    }
+
+    .ats-header {
+        display: block !important;
+        border-bottom: 1.5pt solid #000000;
+        padding-bottom: 8pt;
+        margin-bottom: 12pt;
+    }
+
+    .ats-header h1 {
+        font-size: 17pt;
+        color: #000000;
+    }
+
+    .ats-header p {
+        font-size: 9.5pt;
+        color: #000000;
+        margin-top: 3pt;
+    }
+
+    .content {
+        padding: 0 !important;
+        max-width: 100% !important;
+    }
+
+    .intro-banner,
+    .timeline-item,
+    .card,
+    .edu-row {
+        background: transparent !important;
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+        margin-bottom: 8pt !important;
+    }
+
+    .timeline {
+        border-left: none !important;
+        padding-left: 0 !important;
+        gap: 8pt !important;
+    }
+
+    .timeline-item::before,
+    .eyebrow,
+    .section-title::after {
+        display: none !important;
+    }
+
+    section {
+        margin-bottom: 12pt !important;
+        page-break-inside: avoid;
+    }
+
+    .section-title {
+        border-bottom: 1pt solid #000000;
+        padding-bottom: 2pt;
+        margin-bottom: 6pt !important;
+    }
+
+    .section-title h2 {
+        font-family: Arial, sans-serif !important;
+        font-size: 11.5pt !important;
+        text-transform: uppercase;
+        color: #000000 !important;
+    }
+
+    .grid-2 {
+        display: block !important;
+    }
+
+    .date-pill,
+    .cgpa-badge {
+        background: transparent !important;
+        color: #000000 !important;
+        padding: 0 !important;
+    }
+
+    .org-name,
+    .card .sub,
+    .card p,
+    .bullet-list,
+    .intro-banner p {
+        color: #000000 !important;
+    }
+
+    .tag-group {
+        display: block !important;
+    }
+
+    .tag {
+        display: inline !important;
+        background: transparent !important;
+        border: none !important;
+        color: #000000 !important;
+        padding: 0 !important;
+        font-weight: 400 !important;
+    }
+
+    .tag::after {
+        content: " • ";
+    }
+
+    .tag:last-child::after {
+        content: "";
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ATS Print Header -->
+<div class="ats-header">
+    <h1>SHASHANK KUMAR VERMA — PHARMACIST</h1>
+    <p>Gaya, Bihar | +91 90602 42714 | Shashankkumarvermal@gmail.com | www.linkedin.com/in/Shashank</p>
+</div>
+
+<div class="layout">
+
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+        <div>
+            <div class="avatar-monogram" aria-hidden="true">SV</div>
+            <h1>Shashank Kumar Verma</h1>
+            <span class="role-label">Pharmacist • B. Pharma</span>
+
+            <nav class="side-nav" aria-label="Section Navigation">
+                <a href="#summary">Profile Summary</a>
+                <a href="#experience">Work Experience</a>
+                <a href="#internship">Clinical Internship</a>
+                <a href="#skills">Skills &amp; Competencies</a>
+                <a href="#projects">Projects &amp; Research</a>
+                <a href="#certifications">Certifications</a>
+                <a href="#achievements">Achievements &amp; Activities</a>
+                <a href="#education">Education</a>
+            </nav>
+        </div>
+
+        <div>
+            <div class="sidebar-contact">
+                <div><strong>Location:</strong> Gaya, Bihar</div>
+                <div><strong>Phone:</strong> <a href="tel:+919060242714">+91 90602 42714</a></div>
+                <div><strong>Email:</strong> <a href="mailto:Shashankkumarvermal@gmail.com">Shashankkumarvermal@gmail.com</a></div>
+                <div><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/Shashank" target="_blank" rel="noopener noreferrer">linkedin.com/in/Shashank</a></div>
+            </div>
+            <button type="button" class="print-btn" onclick="window.print()">Download ATS Resume (PDF)</button>
+        </div>
+    </aside>
+
+    <!-- Right Editorial Content -->
+    <main class="content">
+
+        <!-- Summary -->
+        <section id="summary" class="intro-banner">
+            <span class="eyebrow">Clinical Pharmacy &amp; Healthcare Marketing</span>
+            <h2>Bridging Patient Care, Pharmacy Operations &amp; Healthcare Outreach</h2>
+            <p>
+                Detail-oriented B. Pharma graduate with a strong understanding of clinical pharmacy and
+                a keen interest in healthcare marketing. Proven track record across hospital and retail
+                pharmacy settings with specific expertise in outpatient department (OPD) management,
+                patient counselling, field-level operations, inventory auditing, and doctor-patient
+                relationship management.
+            </p>
+            <div class="quick-metrics">
+                <div class="metric">
+                    <strong>6.79</strong>
+                    <span>B. Pharma CGPA (LPU)</span>
+                </div>
+                <div class="metric">
+                    <strong>Hospital &amp; Retail</strong>
+                    <span>Pharmacy Experience</span>
+                </div>
+                <div class="metric">
+                    <strong>3 Projects</strong>
+                    <span>Clinical &amp; Public Health</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Experience -->
+        <section id="experience">
+            <div class="section-title">
+                <h2>Work Experience</h2>
+            </div>
+            <div class="timeline">
+                <article class="timeline-item">
+                    <div class="item-header">
+                        <h3>Pharmacist</h3>
+                        <span class="date-pill">Nov '25 – Present</span>
+                    </div>
+                    <div class="org-name">Ram Medicos | Phagwara, Punjab</div>
+                    <ul class="bullet-list">
+                        <li>Managed a busy retail pharmacy outlet, ensuring accurate dispensing and smooth daily operations.</li>
+                        <li>Consistently met sales targets through effective patient counselling and promotion of health supplements.</li>
+                    </ul>
+                </article>
+
+                <article class="timeline-item">
+                    <div class="item-header">
+                        <h3>Pharmacist (Marketing &amp; Outreach Focused)</h3>
+                        <span class="date-pill">Jul '25 – Sep '25</span>
+                    </div>
+                    <div class="org-name">Jai Mata Di Medical Hall | Patna, Bihar</div>
+                    <ul class="bullet-list">
+                        <li>Collaborated with pharmaceutical distributors to maintain optimal stock levels aligned with seasonal disease trends.</li>
+                        <li>Supported outreach and inventory planning to improve medicine availability for local patients.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- Internship -->
+        <section id="internship">
+            <div class="section-title">
+                <h2>Hospital Internship</h2>
+            </div>
+            <div class="timeline">
+                <article class="timeline-item">
+                    <div class="item-header">
+                        <h3>Hospital Intern</h3>
+                        <span class="date-pill">Jun '23 – Jul '28</span>
+                    </div>
+                    <div class="org-name">Shiva Hospital | Patna, Bihar</div>
+                    <ul class="bullet-list">
+                        <li><strong>Strategic Auditing:</strong> Performed floor audits and managed inventory flow between IPD and OPD.</li>
+                        <li><strong>OPD &amp; IPD Support:</strong> Assisted in Outpatient and Inpatient Departments, sorting expiry medicines 3 months prior to use-before dates.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills">
+            <div class="section-title">
+                <h2>Skills &amp; Competencies</h2>
+            </div>
+            <div class="grid-2">
+                <div class="card">
+                    <h3>Technical Skills</h3>
+                    <div class="tag-group">
+                        <span class="tag">Analytical Excel</span>
+                        <span class="tag">Microsoft PowerPoint</span>
+                        <span class="tag">Microsoft Word</span>
+                        <span class="tag">Field Work (Supply Chain Assistant)</span>
+                        <span class="tag">Customer Relationship Management</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Power Skills</h3>
+                    <div class="tag-group">
+                        <span class="tag neutral">Time Management</span>
+                        <span class="tag neutral">Team Collaboration</span>
+                        <span class="tag neutral">Multitasking</span>
+                        <span class="tag neutral">Positive Attitude</span>
+                        <span class="tag neutral">Adaptability</span>
+                        <span class="tag neutral">Focus on Sales</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects">
+            <div class="section-title">
+                <h2>Projects &amp; Academic Work</h2>
+            </div>
+            <div class="grid-2">
+                <article class="card">
+                    <div class="sub">Clinical Research</div>
+                    <h3>Role of Biomarkers in Personalized Pharmacotherapy</h3>
+                    <p>Explored the application of clinical biomarkers in tailoring drug therapy for improved patient outcomes.</p>
+                </article>
+
+                <article class="card">
+                    <div class="sub">Intellectual Property / Copyright</div>
+                    <h3>Action of Antiepileptic Drugs on Excitatory Synapses</h3>
+                    <p>Authored copyrighted academic work examining the pharmacological mechanisms of antiepileptic drugs on excitatory synapses.</p>
+                </article>
+
+                <article class="card">
+                    <div class="sub">Community Health</div>
+                    <h3>Public Health Awareness — Giloy</h3>
+                    <p>Conducted an awareness program highlighting Giloy and its preventive health benefits.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section id="certifications">
+            <div class="section-title">
+                <h2>Certifications</h2>
+            </div>
+            <div class="grid-2">
+                <article class="card">
+                    <div class="sub">Aug '23</div>
+                    <h3>Monitoring of Adverse Drug Reactions &amp; Its Reporting</h3>
+                    <p>Completed training cum workshop focused on pharmacovigilance, ADR monitoring, and regulatory reporting.</p>
+                </article>
+
+                <article class="card">
+                    <div class="sub">Nov '23</div>
+                    <h3>Understanding Google Cloud Security and Operations</h3>
+                    <p>Certified in foundational cloud security principles and operational workflows.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Achievements & Co-Curricular -->
+        <section id="achievements">
+            <div class="section-title">
+                <h2>Achievements &amp; Co-Curricular Activities</h2>
+            </div>
+            <div class="grid-2">
+                <article class="card award-card">
+                    <div class="sub">Achievements</div>
+                    <ul class="bullet-list" style="margin-top: 8px;">
+                        <li><strong>1st Position (Oct '22):</strong> Video Making Competition, National Ayurveda Day at Lovely Professional University.</li>
+                        <li><strong>2nd Position (Sep '25):</strong> Video Making Competition, National Pharmacy Day.</li>
+                    </ul>
+                </article>
+
+                <article class="card award-card">
+                    <div class="sub">Co-Curricular Activities</div>
+                    <ul class="bullet-list" style="margin-top: 8px;">
+                        <li><strong>Conference on Female Hygiene Management (Nov '22):</strong> Distributed sanitary supplies and educated rural populations on infection prevention.</li>
+                        <li><strong>Giloy Life Awareness Program:</strong> Participated in a field awareness campaign promoting modern healthcare.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section id="education">
+            <div class="section-title">
+                <h2>Education</h2>
+            </div>
+            <div class="edu-stack">
+                <div class="edu-row">
+                    <div>
+                        <h3>Bachelor of Pharmacy (B. Pharma)</h3>
+                        <p>Lovely Professional University — Phagwara, Punjab</p>
+                    </div>
+                    <span class="cgpa-badge">CGPA: 6.79</span>
+                </div>
+
+                <div class="edu-row">
+                    <div>
+                        <h3>Higher Secondary</h3>
+                        <p>T. Model High School — Gaya, Bihar</p>
+                    </div>
+                    <span class="cgpa-badge">CGPA: 6.50</span>
+                </div>
+
+                <div class="edu-row">
+                    <div>
+                        <h3>Secondary</h3>
+                        <p>Mount Litera Zee School — Gaya, Bihar</p>
+                    </div>
+                    <span class="cgpa-badge">CGPA: 6.00</span>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <span>&copy; 2026 Shashank Kumar Verma</span>
+            <span>Clinical Pharmacy • Retail Operations • Healthcare Marketing</span>
+        </footer>
+
+    </main>
+</div>
+
+</body>
+</html>
